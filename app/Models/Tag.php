@@ -1,0 +1,12 @@
+<?php
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Tag extends Model {
+    protected $fillable = ['task_id', 'name'];
+
+    public function task() {
+        return $this->belongsTo(Task::class);
+    }
+}
